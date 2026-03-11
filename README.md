@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**arthisaravanan1801206-gan/arthisaravanan1801206-gan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence and Data Science Student  
+📊 Aspiring Data Analyst  
+💻 Learning Python, SQL, Power BI, and Machine Learning  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Power BI
+- Data Analysis
+- Machine Learning Basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goal
+To become a skilled Data Analyst and work on real-world data projects.
+
+## Projects
+- Data Analysis using Python
+- SQL Data Queries
+- Power BI Dashboard
